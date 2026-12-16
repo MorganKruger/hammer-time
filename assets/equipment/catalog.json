@@ -1,0 +1,170 @@
+[
+  {
+    "id": "longsword",
+    "name": "Longsword",
+    "category": "sword",
+    "jobRole": "Knight",
+    "mass": 18,
+    "size": [
+      0.35,
+      1.3,
+      0.1
+    ],
+    "model": "assets/models/equipment/longsword.obj",
+    "texture": "assets/textures/equipment/longsword.png"
+  },
+  {
+    "id": "broadsword",
+    "name": "Heavy Broadsword",
+    "category": "sword",
+    "jobRole": "Champion",
+    "mass": 24,
+    "size": [
+      0.4,
+      1.25,
+      0.1
+    ],
+    "model": "assets/models/equipment/broadsword.obj",
+    "texture": "assets/textures/equipment/broadsword.png"
+  },
+  {
+    "id": "dagger",
+    "name": "Assassin Dagger",
+    "category": "dagger",
+    "jobRole": "Rogue",
+    "mass": 8,
+    "size": [
+      0.2,
+      0.65,
+      0.06
+    ],
+    "model": "assets/models/equipment/dagger.obj",
+    "texture": "assets/textures/equipment/dagger.png"
+  },
+  {
+    "id": "battleaxe",
+    "name": "Viking Battleaxe",
+    "category": "axe",
+    "jobRole": "Berserker",
+    "mass": 28,
+    "size": [
+      0.46,
+      1.12,
+      0.12
+    ],
+    "model": "assets/models/equipment/battleaxe.obj",
+    "texture": "assets/textures/equipment/battleaxe.png"
+  },
+  {
+    "id": "warhammer",
+    "name": "Crusher Warhammer",
+    "category": "hammer",
+    "jobRole": "Paladin",
+    "mass": 34,
+    "size": [
+      0.44,
+      1.1,
+      0.2
+    ],
+    "model": "assets/models/equipment/warhammer.obj",
+    "texture": "assets/textures/equipment/warhammer.png"
+  },
+  {
+    "id": "mace",
+    "name": "Flanged Mace",
+    "category": "mace",
+    "jobRole": "Cleric",
+    "mass": 26,
+    "size": [
+      0.28,
+      1.0,
+      0.28
+    ],
+    "model": "assets/models/equipment/mace.obj",
+    "texture": "assets/textures/equipment/mace.png"
+  },
+  {
+    "id": "spear",
+    "name": "Infantry Spear",
+    "category": "polearm",
+    "jobRole": "Lancer",
+    "mass": 20,
+    "size": [
+      0.14,
+      1.85,
+      0.1
+    ],
+    "model": "assets/models/equipment/spear.obj",
+    "texture": "assets/textures/equipment/spear.png"
+  },
+  {
+    "id": "kite_shield",
+    "name": "Kite Shield",
+    "category": "shield",
+    "jobRole": "Guard",
+    "mass": 30,
+    "size": [
+      0.58,
+      0.92,
+      0.1
+    ],
+    "model": "assets/models/equipment/kite_shield.obj",
+    "texture": "assets/textures/equipment/kite_shield.png"
+  },
+  {
+    "id": "round_shield",
+    "name": "Round Buckler",
+    "category": "shield",
+    "jobRole": "Raider",
+    "mass": 22,
+    "size": [
+      0.74,
+      0.14,
+      0.74
+    ],
+    "model": "assets/models/equipment/round_shield.obj",
+    "texture": "assets/textures/equipment/round_shield.png"
+  },
+  {
+    "id": "greathelm",
+    "name": "Knight Greathelm",
+    "category": "armor",
+    "jobRole": "Knight",
+    "mass": 22,
+    "size": [
+      0.44,
+      0.42,
+      0.44
+    ],
+    "model": "assets/models/equipment/greathelm.obj",
+    "texture": "assets/textures/equipment/greathelm.png"
+  },
+  {
+    "id": "plowshare",
+    "name": "Iron Plowshare",
+    "category": "tool",
+    "jobRole": "Farmer",
+    "mass": 32,
+    "size": [
+      0.45,
+      0.36,
+      0.76
+    ],
+    "model": "assets/models/equipment/plowshare.obj",
+    "texture": "assets/textures/equipment/plowshare.png"
+  },
+  {
+    "id": "cleaver",
+    "name": "Butcher Cleaver",
+    "category": "tool",
+    "jobRole": "Cook",
+    "mass": 12,
+    "size": [
+      0.26,
+      0.64,
+      0.08
+    ],
+    "model": "assets/models/equipment/cleaver.obj",
+    "texture": "assets/textures/equipment/cleaver.png"
+  }
+]

@@ -1,0 +1,34 @@
+Act as an expert WebGL/Three.js developer and game architect. Help me scaffold a 3D game using Three.js and a 3D physics library (such as Cannon.js or Ammo.js). 
+
+To ensure fast development without a regression-testing framework, prioritize highly modular, uncoupled, and scalable code using a strict component-based or state-driven architecture. 
+
+Implement the core systems based on the detailed specifications below:
+
+### 1. Physics & Interaction Rules (High Priority)
+* **Heavy Objects:** All shop objects (ore, equipment, tools) have high mass. 
+* **Player Body / Direct Dragging:** The user can click-drag to move objects "by hand," but the force applied must be heavily dampened (very slow movement).
+* **Stamina & HUD Feedback:** Direct dragging depletes a player stamina pool. If stamina is low or the user repeatedly drags heavy items, trigger a HUD warning text: "The hammer is more effective for this."
+* **The Hammer Mechanic:** Hitting objects with the physics-enabled hammer must apply a high-velocity impulse. The primary method of moving items across the shop (e.g., launching an ore block from a pile to the smelter) must be hitting them with the hammer.
+
+### 2. Core Loop & Workflow (Jacksmith-Style)
+* **Day Cycle Structure:** A fixed array of customer orders per day.
+* **Order Types:** 
+  1. *Creation:* Requires a template, launching raw ore into the smelter, moving liquid to the forge, and shaping.
+  2. *Modification:* Upgrading or fixing a customer's existing item.
+* **Stations:** Define spatial vectors/zones in the shop for the Pile, Smelter, Forge, and Anvil.
+
+### 3. Stamping & Quality Progression
+* **Stamping:** Mechanics to swing the hammer to stamp symbols, reinforcements, or magical runes onto equipment using precise collisions.
+* **Quality Score:** Every physical task (smelting, forging, precision of stamps) calculates a quality multiplier that dictates order payout and upgrade success.
+* **Upgrades:** Earned gold allows:
+  1. Purchasing bigger/better hammers.
+  2. Crafting custom reinforcements and stamping them onto secondary hammers to modify their physics properties (mass, impact force).
+  3. Purchasing preset magical rune stamps (used for optional high-value customer requests).
+
+### 4. Technical Deliverables for Phase 1
+Provide the boilerplate architecture including:
+1. **Game Engine / Scene Setup:** Clean initialization of Three.js and the Physics World.
+2. **State Manager:** A simple, decoupled state machine managing [Day_Start, Customer_Active, Crafting, Order_Complete, Day_End].
+3. **Player/Interaction Controller:** Click-drag physics constraints (slow) vs. Hammer collision impulse logic (fast), complete with the Stamina system tracking.
+
+Keep the code clean, strictly typed (or well-commented JS), and split into clear logical modules. Do not write full game content yet; provide the scalable foundational architecture first.
